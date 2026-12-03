@@ -29,7 +29,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "evilutils"
 authors = [
-    { name="Ernest Izdebski", email="44341687+ernieIzde8ski@users.noreply.github.com" }
+    { name="Erni Izdebski", email="44341687+erniIzde8ski@users.noreply.github.com" }
 ]
 description = "All of the utils I don't want to write twice."
 readme = { file = "README.md", content-type="text/markdown" }
