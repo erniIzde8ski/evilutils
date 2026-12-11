@@ -8,7 +8,7 @@ repos:
         exclude: "\\.basedpyright/baseline\\.json$"
       - id: trailing-whitespace
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.17.6"
+    rev: "v0.17.7"
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -57,5 +57,3 @@ repos:
         types_or: [python]
         pass_filenames: false
         additional_dependencies: *pyDeps
-
-
